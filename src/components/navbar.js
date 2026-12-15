@@ -30,8 +30,10 @@ function Navbar(props){
     )
 }
 
-export default () =>(
+const NavbarWithAuth = () =>(
     <AuthConsumer>
         { (context) => (<Navbar isUsuarioAutenticado={context.isAutenticado} deslogar={context.encerrarSessao}/>) }
     </AuthConsumer>
 )
+
+export default NavbarWithAuth
