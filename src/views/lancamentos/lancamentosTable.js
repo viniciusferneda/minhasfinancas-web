@@ -2,7 +2,7 @@ import React from 'react'
 
 import currencyFormatter from 'currency-formatter'
 
-export default props => {
+const LancamentosTable = props => {
 
     const rows = props.lancamentos.map(lancamento => {
         return (
@@ -58,3 +58,5 @@ export default props => {
         </table>
     )
 }
+
+export default LancamentosTable

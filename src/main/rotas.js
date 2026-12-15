@@ -40,8 +40,10 @@ function Rotas(props){
     )
 }
 
-export default () => (
+const RotasWithAuth = () => (
     <AuthConsumer>
         { (context) => (<Rotas isUsuarioAutenticado={context.isAutenticado}/>) }
     </AuthConsumer>
 )
+
+export default RotasWithAuth
